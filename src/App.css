@@ -1,0 +1,118 @@
+/* RESET */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", sans-serif;
+
+  /* BACKGROUND */
+  background: linear-gradient(135deg, #667eea, #764ba2);
+
+  text-align: center;
+}
+
+/* HEADING */
+h1 {
+  color: white;
+  margin-top: 40px;
+  font-size: 2.5rem;
+}
+
+/* FORM */
+.todo-form {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 20px;
+}
+
+.todo-form input {
+  padding: 10px;
+  width: 250px;
+  border-radius: 20px;
+  border: none;
+  outline: none;
+  font-size: 15px;
+}
+
+/* ADD BUTTON (ONLY FORM BUTTON) */
+.todo-form button {
+  padding: 10px 15px;
+  border-radius: 20px;
+  border: none;
+
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.todo-form button:hover {
+  background: #ff9500;
+}
+
+/* LIST */
+ul {
+  padding: 0;
+}
+
+/* TODO ITEM */
+li {
+  list-style: none;
+  margin: 10px auto;
+  width: 320px;
+  padding: 12px;
+
+  background: white;
+  color: black;
+
+  border-radius: 10px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  transition: 0.3s;
+}
+
+/* HOVER EFFECT */
+li:hover {
+  transform: scale(1.03);
+}
+
+/* CHECKBOX */
+input[type="checkbox"] {
+  transform: scale(1.2);
+  cursor: pointer;
+}
+
+/* DELETE BUTTON (STRONG FIX) */
+.delete-btn {
+  background-color: red !important;
+  color: white !important;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.delete-btn:hover {
+  background-color: darkred !important;
+}
+
+/* DARK MODE (optional) */
+.dark {
+  background: #111;
+  color: white;
+}
+
+.dark li {
+  background: #333;
+  color: white;
+}
+
+.dark input {
+  background: #222;
+  color: white;
+}
